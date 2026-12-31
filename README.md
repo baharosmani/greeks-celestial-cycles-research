@@ -1,6 +1,6 @@
 # Greeks, Celestial Cycles, and Market Moves — A Research Project
 
-An independent research project by Bahar Osmani, built and run with an AI research assistant.
+An independent research project developed by Spring Sky Beauty, built and run with an AI research assistant.
 
 ## The question
 
